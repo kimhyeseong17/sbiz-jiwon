@@ -47133,11 +47133,28 @@
     "region": "전국",
     "industry": "전업종",
     "amount": "",
-    "applyStart": "2026-12-14",
+    "applyStart": "2026-12-11",
     "applyEnd": "2027-01-21",
     "registeredAt": "",
     "sourceUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326",
     "howto": "",
     "summary": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고를 붙임과 같이 게시합니다."
+  },
+  {
+    "id": "179999",
+    "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
+    "field": "행사ㆍ네트워크",
+    "agency": "중소벤처기업부",
+    "org": "글로벌협력실",
+    "target": "창업기업 지원역량을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관 - 단 국내 법인만 가능하며, 신청은 주관기관 대표자 명의로만 가능",
+    "region": "전국",
+    "industry": "전업종",
+    "amount": "",
+    "applyStart": "2026-12-15",
+    "applyEnd": "2027-01-07",
+    "registeredAt": "",
+    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
+    "howto": "",
+    "summary": "국내 스타트업 생태계의 글로벌 연계 강화를 위해 운영되는 글로벌 스타트업 페스티벌 행사의 주관기관 모집을 다음과 같이 공고합니다."
   }
 ]
